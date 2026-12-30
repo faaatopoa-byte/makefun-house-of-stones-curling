@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House of Stones — Championship Curling</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #081222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #cfe2f5;
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+    touch-action: none;
+  }
+  p.hint {
+    margin: 10px 16px 14px;
+    font-size: 14px;
+    text-align: center;
+    color: #8fb0d4;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="hint">Mouse aim · click to deliver · hold SPACE while the stone slides to sweep · 1–4 shot type · A/D turn · W/S weight · R replay · B bracket · T practice · H help</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
